@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Secret Number</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game-container">
+
+    <h1>Guess my Number</h1>
+
+    <!-- Range Selection -->
+    <div id="setupArea">
+
+        <p>Choose your number range</p>
+
+        <div class="range-inputs">
+
+            <input
+                    type="number"
+                    id="minNumber"
+                    placeholder="Minimum"
+            >
+
+            <input
+                    type="number"
+                    id="maxNumber"
+                    placeholder="Maximum"
+            >
+
+        </div>
+
+        <button onclick="startGame()">Start Game</button>
+
+    </div>
+
+
+    <!-- Game Area -->
+    <div id="gameArea">
+
+        <p id="rangeDisplay"></p>
+
+        <input
+                type="number"
+                id="guessInput"
+                placeholder="Enter your guess"
+        >
+
+        <button onclick="checkGuess()">Guess</button>
+
+        <p id="message"></p>
+
+        <p id="attempts"></p>
+
+        <!-- Hint -->
+        <button
+                id="hintButton"
+                onclick="getHint()"
+        >
+            💡 Get Hint
+        </button>
+
+        <p id="hint"></p>
+
+        <!-- Play Again -->
+        <button onclick="resetGame()">
+            🔄 New Game
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,204 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+
+    background:
+        radial-gradient(circle at 20% 20%, #164e63 0%, transparent 35%),
+        radial-gradient(circle at 80% 80%, #4c1d3d 0%, transparent 35%),
+        #07191c;
+    color: #ffffff;
+}
+
+/* MAIN GAME CARD */
+.game-container {
+    width: 92%;
+    max-width: 480px;
+    padding: 42px 35px;
+    text-align: center;
+    background: rgba(10, 32, 36, 0.94);
+    border: 1px solid rgba(45, 212, 191, 0.35);
+    border-radius: 24px;
+    box-shadow:
+        0 0 25px rgba(20, 184, 166, 0.18),
+        0 25px 70px rgba(0, 0, 0, 0.55);
+}
+
+/* TITLE */
+h1 {
+    margin: 0 0 12px;
+    font-size: 38px;
+
+    background: linear-gradient(90deg,#2dd4bf,#67e8f9,#fb7185);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.game-container > p {
+    color: #a7c9c9;
+    margin-bottom: 28px;
+}
+
+/* RANGE INPUT AREA */
+.range-inputs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+.range-inputs input {
+    width: 50%;
+}
+
+/* ALL INPUTS */
+input {
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #285b60;
+    background: #092326;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+    transition: 0.25s;
+}
+input::placeholder {
+    color: #6f999b;
+}
+input:focus {
+    border-color: #2dd4bf;
+    box-shadow:
+        0 0 0 3px rgba(45, 212, 191, 0.10),
+        0 0 18px rgba(45, 212, 191, 0.22);
+}
+
+/* GAME INPUT */
+#guessInput {
+    width: 100%;
+    margin: 20px 0 12px;
+}
+
+/* BUTTONS */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(100deg,#0f766e,#e11d48);
+
+    box-shadow:
+        0 8px 20px rgba(15, 118, 110, 0.22);
+   transition:
+        transform 0.2s,
+        box-shadow 0.2s,
+        filter 0.2s;
+}
+button:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 12px 28px rgba(45, 212, 191, 0.28);
+    filter: brightness(1.12);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+/* RANGE DISPLAY */
+#rangeDisplay {
+    margin-top: 10px;
+    color: #5eead4;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* MESSAGE */
+#message {
+    min-height: 32px;
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* ATTEMPTS */
+#attempts {
+    color: #8fb5b7;
+    font-size: 15px;
+}
+
+/* HINT BUTTON */
+#hintButton {
+    margin-top: 18px;
+    background: linear-gradient(100deg,#b45309,#f59e0b);
+
+    box-shadow: 0 7px 20px rgba(245, 158, 11, 0.18);
+}
+#hintButton:hover {
+    box-shadow:  0 10px 25px rgba(245, 158, 11, 0.30);
+}
+
+/* HINT */
+#hint {
+    min-height: 28px;
+    margin-top: 18px;
+    padding: 10px;
+    border-radius: 10px;
+    color: #fde68a;
+    background: rgba(245, 158, 11, 0.06);
+    border: 1px solid rgba(245, 158, 11, 0.12);
+    font-size: 15px;
+}
+
+/* PLAY AGAIN */
+#gameArea button:last-child {
+    margin-top: 25px;
+    background: transparent;
+    border: 1px solid #35676b;
+    color: #9dc5c7;
+    box-shadow: none;
+}
+#gameArea button:last-child:hover {
+    background: rgba(45, 212, 191, 0.08);
+    border-color: #2dd4bf;
+    color: white;
+}
+
+/* GAME AREA */
+#gameArea {
+    display: none;
+}
+
+/* MOBILE */
+@media (max-width: 520px) {
+
+    .game-container {
+        width: 94%;
+
+        padding: 32px 22px;
+
+        border-radius: 20px;
+    }
+
+    h1 {
+        font-size: 31px;
+    }
+
+    .range-inputs {
+        flex-direction: column;
+    }
+
+    .range-inputs input {
+        width: 100%;
+    }
+}
