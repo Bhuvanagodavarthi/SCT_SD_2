@@ -1,6 +1,6 @@
 # 🎯 Secret Number Game
 
-## SkillCraft Technology Internship — Task 2
+## Task 2 - SkillCraft Technology 
 
 A browser-based number guessing game where the player chooses a custom number range and tries to find the randomly generated secret number within a limited number of attempts.
 
